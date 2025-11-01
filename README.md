@@ -1,19 +1,7 @@
 # E-Commerce Website in Django
-This is a simple e-commerce website built with Django (Python).
-
-I've made this as a "Jewelry Shopping Website".
 
 ## Screenshots
 
-![S1](https://github.com/nikhilyadvv/ecommerce_website/assets/74718187/9aa3bb0a-7e47-4a50-a4c5-adceb05a9123)
-
-![S2](https://github.com/nikhilyadvv/ecommerce_website/assets/74718187/26c13003-2bae-4aa5-b638-8e095d3e9234)
-
-![S3](https://github.com/nikhilyadvv/ecommerce_website/assets/74718187/365277fb-ba9b-42c1-9603-358cd4774efc)
-
-![S4](https://github.com/nikhilyadvv/ecommerce_website/assets/74718187/c13b2ed5-2fa1-4c04-925c-32aefdc4ed47)
-
-![S5](https://github.com/nikhilyadvv/ecommerce_website/assets/74718187/f8f203f3-2894-427a-a61e-11b5cd5d5c0b)
 
 ## Features of this Project
 
@@ -38,7 +26,6 @@ I've made this as a "Jewelry Shopping Website".
 7. Change Password
 8. Reset Password
 
-## How to Install and Run this project?
 
 ### Installation
 **1. Create a Folder where you want to save the project**
@@ -47,25 +34,26 @@ I've made this as a "Jewelry Shopping Website".
 
 Install Virtual Environment First
 ```
-$  pip install virtualenv
+pip install virtualenv
 ```
 
 Create Virtual Environment
 
 ```
-$  python -m venv venv
+python -m venv venv 
 ```
 
-Activate Virtual Environment
+Activate Virtual Environment 
 
 ```
-$  source venv/scripts/activate
+venv/scripts/activate
+
 ```
 
 
 **3. Install Requirements from 'requirements.txt'**
 ```python
-$  pip install -r requirements.txt
+pip install -r requirements.txt
 ```
 
 **4. Add the hosts**
@@ -80,7 +68,7 @@ ALLOWED_HOSTS = ['*']
 **5. Now Run Server**
 
 ```python
-$ python manage.py runserver
+python manage.py runserver
 ```
 
 
@@ -89,7 +77,7 @@ $ python manage.py runserver
 Create Super User (Admin)
 
 ```
-$  python manage.py createsuperuser
+python manage.py createsuperuser
 ```
 
 Then Add Email, Username and Password
